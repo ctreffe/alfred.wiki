@@ -76,7 +76,7 @@ python run.py
 The experiment should start in a new window and look like this:
 ![Test Experiment](http://www.the-experimenter.com/content/alfred/img/installation/test_experiment.jpg)
 
-**Congratulations!** You have now succesfully installed Alfred on your machine.
+**Congratulations!** You have now successfully installed Alfred on your machine.
 
 ## Using Alfred in an IDE
 If you use an IDE and need to configure your python interpreter you can find the correct python executable located under the following path:
