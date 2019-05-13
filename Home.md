@@ -1,6 +1,6 @@
 # Alfred - A library for rapid experiment development
 
-Welcome to the alfred-public wiki!
+Welcome to the Alfred wiki!
 
 ## Installing Alfred 3
 We have created step-by-step guides for the installation of Alfred both on Windows and MacOS:

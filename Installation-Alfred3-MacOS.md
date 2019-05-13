@@ -63,7 +63,7 @@ source $HOME/.virtualenvs/alfred3/bin/activate
 
 ```bash
 cd PATH-TO-FOLDER
-python setup.py install
+python3 setup.py install
 ```
 
 (*Hint: You can easily copy the path to the folder by right-clicking on it and then pressing the `option` key. Now you can see that `Copy "filename"` turns into `Copy "filename" as Pathname`.*)
