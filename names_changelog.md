@@ -1,9 +1,9 @@
 # Overview of Changed Names between Alfred 0.2b5 and Alfred 0.3
 ## Summary
-#### `Page` becomes `Page` 
-- In general, we changed all occurences of `Page` to `Page`, because that is a better reflection of how an alfred experiment is structured.
-#### `PageGroup` becomes `Section` 
-- Parallel to the change from `Page` to `Page`, we changed `PageGroup` and `QG` to `Section`. We think this is a more concise label for the structure of Alfred Experiments.
+#### `Question` becomes `Page` 
+- In general, we changed all occurences of `Question` to `Page`, because that is a better reflection of how an alfred experiment is structured.
+#### `QuestionGroup` becomes `Section` 
+- Parallel to the change from `Question` to `Page`, we changed `QuestionGroup` and `QG` to `Section`. We think this is a more concise label for the structure of Alfred Experiments.
 #### `lowerCamelCase` becomes `underscore_case` 
 - The remaining changes reflect our effort to adhere to the *Python Enhancement Proposal* ([PEP - click for more info](https://www.python.org/dev/peps/pep-0008/)) by switching from `lowerCamelCase` (starting a new word in function or variable names with a capital letter) to `underscore_case` (separating words in function or variable names with an underscore).
 
@@ -23,7 +23,7 @@
 `Question` | `Page`
 `QuestionController` | `PageController`
 `QuestionCore` | `PageCore`
-`QuestionGroup` | `PageGroup`
+`QuestionGroup` | `Section`
 `QuestionPlaceholder` | `PagePlaceholder`
 `SegmentedQG` | `SegmentedSection`
 `WebCompositeQuestion` | `WebCompositePage`
