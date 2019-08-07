@@ -1,5 +1,7 @@
 # How do I correctly tell Alfred about the login data for my MongoDB?
 
+> **Note**: You only need to do this, if you want to locally run Alfred experiments that still save data to a web-database. If you are using Alfred with Mortimer, Mortimer handles the database operations for you.
+
 We have three options available:
 
 1. Set your login data as encrypted environment variables (recommended)
@@ -24,7 +26,7 @@ After setting an environment variable, you need to restart your code editor(e.g.
 
 We use the python module `cryptography` with its encryption class `Fernet`.
 
-### Generate and save a random key
+### Generate and save a random key to an environment variable
 The code below will generate a random key for you. We use this key to encrypt and decrypt the login data.
 ```python
 from cryptography.fernet import Fernet
@@ -34,7 +36,7 @@ print(key)
 
 Now copy the key and save it to an environment variable with the name `ALFRED_SECRET_KEY`.
 
-### Encrypt
+### Encrypt login data and save to environment variables
 The code below will prompt you to enter your login data and return an encrypted version.
 
 ```python
@@ -49,13 +51,12 @@ f = Fernet(key)
 encrypted_username = f.encrypt(username).decode()
 encrypted_password = f.encrypt(password).decode()
 
-print(f"Encrypted Username (please copy): {encrypted_username}\n")
-print(f"Encrypted Password (please copy): {encrypted_password}\n")
+print("Encrypted Username (please copy): {x}\n".format(x=encrypted_username))
+print("Encrypted Password (please copy): {x}\n".format(x=encrypted_password))
 ```
 
-## Next steps
-### What should your environment variables be called?
-The variables should be called `ALFRED_MONGODB_USER` and `ALFRED_MONGODB_PASSWORD`
+Now copy both the encrypted username and password and save them to environment variables called `ALFRED_MONGODB_USER` and `ALFRED_MONGODB_PASSWORD`.
+
 
 ### How should your config.conf look?
 Here, we show only the part relevant for the access to MongoDB. As you can see, you can leave the fields `user`, `password` and `encrypted_login_data` empty if you use an environment variable.
@@ -68,7 +69,7 @@ level = 1
 host = <address of the server holding your mongodb >
 database = <name of the database you want to use >
 collection = <name of the collection you want to use >
-user = 
+user =
 password =
 encrypted_login_data =
 ```
@@ -101,7 +102,7 @@ Now copy the key and save it to an environment variable with the name `ALFRED_SE
 - [Mac & Linux: Hiding Passwords and Secret Keys in Environment Variables](https://www.youtube.com/watch?v=5iWhQWVXosU&t=2s)
 - [Windows: Hiding Passwords and Secret Keys in Environment Variables](https://www.youtube.com/watch?v=IolxqkL7cD8)
 
-After setting an environment variable, you need to restart your Code Editor(e.g. PyCharm, SublimeText) and the Shell / Terminal, if you use it. Otherwise, the new environment variable will not be found.
+After setting an environment variable, you need to restart your Editor(e.g. PyCharm, SublimeText) and the Shell / Terminal, if you use it. Otherwise, the new environment variable will not be found.
 
 ### Encrypt your login data
 
@@ -119,8 +120,8 @@ f = Fernet(key)
 encrypted_username = f.encrypt(username).decode()
 encrypted_password = f.encrypt(password).decode()
 
-print(f"Encrypted Username (please copy): {encrypted_username}\n")
-print(f"Encrypted Password (please copy): {encrypted_password}\n")
+print("Encrypted Username (please copy): {}\n".format(x=encrypted_username))
+print("Encrypted Password (please copy): {}\n".format(x=encrypted_password))
 ```
 
 ### Set your config.conf
@@ -142,6 +143,8 @@ encrypted_login_data = true
 ```
 
 # Set your login data as raw, unencrypted strings in the config.conf
+
+> **WARNING**: If you are using this method, any subject who opens the config.conf file belongig to your experiment will be able to gain access to your database login data. This is very unsafe and should only be used for testing purposes.
 
 You can also paste your password directly into the config.conf, although **this is not recommended**, because anyone will be able to get hold of your password simply by opening your config.conf. You also need to be very careful when sharing your code, because you probably don't want your mongoDG password archived on the OSF.
 
