@@ -23,9 +23,9 @@ This is what your script.py (starting from Section 2) would look like:
 #################################################
 
 EXP_TYPE = 'web'
-EXP_NAME='Alfred Beispiel'
+EXP_NAME = 'Alfred Beispiel'
 EXP_AUTHOR_MAIL = 'name@mail.com'
-EXP_VERSION='1.0'
+EXP_VERSION = '1.0'
 
 # define filter function 1
 def filter_condition1(experiment):
