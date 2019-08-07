@@ -58,7 +58,7 @@ source $HOME/.virtualenvs/alfred3/bin/activate
 ## Installing Alfred
 
 9. We are now ready to **install Alfred**. 
-    - First, download the newest Alfred release from zenodo and extract the .zip archive by double-clicking on it. Link: [Alfred on zenodo](https://zenodo.org/record/2677731#.XNlzxtNLjBI) (where is the download button? [it's marked red here](https://i.imgur.com/wkPQzTX.png))  
+    - First, download the newest Alfred release from zenodo and extract the .zip archive by double-clicking on it. Link: [Alfred on zenodo](https://zenodo.org/record/2677731#.XNlzxtNLjBI)
     - Then **switch to the path** of your extracted folder in terminal and execute **setup.py** via python by pasting the following commands into terminal:
 
 ```bash
