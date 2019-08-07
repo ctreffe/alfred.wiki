@@ -16,15 +16,6 @@ This wiki contains resources to help you use Alfred:
 ### [[Frequently Asked Questions (FAQ)|FAQs3]]
 
 ## Older Versions
-If you need to install Alfred 2 (v0.2b5), you can follow these step-by-step instructions:
-
-[[Installation: Windows|Installation-Windows]] <br>
-[[Installation: MacOS|Installation-MacOS]] <br>
-
-**Note**: Alfred 2 is based on Python 2.7. Support for this Python version ends in 2020. We do not recommend the use of Alfred 2 anymore. Please switch to Alfred 3, which uses a modern version of Python and is under active development.
-
-
-## Install older Versions
 > **WARNING**: Alfred 2 is based on Python 2.7. Support for this Python version ends in 2020. We do not recommend the use of Alfred 2 anymore and are not actively developing it. Please switch to Alfred 3, which uses a modern version of Python and is under active development.
 
 If you need to install Alfred 2 (v0.2b5), you can follow these step-by-step instructions:
