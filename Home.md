@@ -11,8 +11,8 @@ We have created step-by-step guides for the installation of Alfred both on Windo
 ## Use Alfred 3
 This wiki contains resources to help you use Alfred:
 
-### [[Step-by-step guide to Experiment Creation|Experiment-Guide]]
-### [[Documentation of Elements|Element-Reference]]
+### [[Step-by-Step Guide to Experiment Creation|Experiment-Guide]]
+### [[Element Reference|Element-Reference]]
 ### [[Frequently Asked Questions (FAQ)|FAQs3]]
 
 ## Older Versions
@@ -22,5 +22,3 @@ If you need to install Alfred 2 (v0.2b5), you can follow these step-by-step inst
 
 [[Installation: Windows|Installation-Windows]] <br>
 [[Installation: MacOS|Installation-MacOS]] <br>
-
-The FAQs for Alfred 2 can be found here: [[FAQs for Alfred 2|FAQs2]]
