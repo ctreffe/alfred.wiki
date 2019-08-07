@@ -1,6 +1,8 @@
 # How can I use SSL to encrypt data transmission to my MongoDB?
 
-Basically, this is a three-step process, of course with some smaller steps in the middle. The big ones are:
+> **Note**: You only need to do this, if you want to locally run Alfred experiments that still save data to a web-database. If you are using Alfred with Mortimer, Mortimer handles the database operations for you.
+
+Basically, this is a three-step process:
 
 1. [[Create your own SSL certificates|faq007_ssl-certificates]]
 1. Configure your MongoDB to use SSL
