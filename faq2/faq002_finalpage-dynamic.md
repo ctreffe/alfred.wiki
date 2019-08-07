@@ -2,11 +2,11 @@
 
 If you already know how to create dynamic content in Alfred, this one is quite straightforward:
 
-1. Define a custom class in Section 3 that creates a dynamic page, depending on your chosen conditions. Lets say that class is called `FinalQuestion`.
+1. Define a custom class in Section 3 that creates a dynamic page, depending on your chosen conditions. Lets say you call that class `FinalQuestion`.
 2. Use this class to define a page in Section 4. Lets say you call that page `p_fin`.
-3. Add the command `exp.questionController.appendItemToFinishQuestionGroup(p_fin)` to the definition of the method `generate_experiment` in Section 4. If your page has a different name, make sure to enter the correct name instead of `p_fin`.
+3. Add the command `exp.page_controller.append_item_to_finish_section(p_fin)` to the definition of the method `generate_experiment` in Section 4. If your page has a different name, make sure to enter the correct name instead of `p_fin`.
 
-This is a minimal example of what your Sections 3 and 4 would look like with a dynamic customized final page. In this example, the content of the final page depends participants' answer to the informed consent question.
+This is a minimal example of what your Sections 3 and 4 would look like with a dynamic customized final page. In this example, the content of the final page depends on participants' answer to the consent question from the first page of the experiment.
 
 ```python
 #################################
@@ -15,16 +15,19 @@ This is a minimal example of what your Sections 3 and 4 would look like with a d
 
 
 class FinalQuestion(CompositeQuestion):
-    def onShowingWidget(self):
-        consent = self._experiment.dataManager.findExperimentDataByUid('p1')['consent']
+    def on_showing_widget(self):
+        # load subjects' answer to the question "consent" on page "p1"
+        consent = self._experiment.data_manager.find_experiment_data_by_uid('p1')['consent']
 
-        if consent == 1:
-            p_fin_text = TextElement("Text if consent is equal to 1.")
+        # define the content of the text on this page depending on the subjects' answer
+        if consent == 1: # if a subject chose "Yes"
+            p_fin_text = TextElement("Text if consent is equal to 1.") 
 
-        elif consent == 2:
+        elif consent == 2: # if a subject chose "No"
             p_fin_text = TextElement("Text if consent is equal to 2.")
 
-        self.addElements(p_fin_text)
+        # append the content to the page
+        self.append(p_fin_text)
 
 
 ########################################
@@ -33,25 +36,22 @@ class FinalQuestion(CompositeQuestion):
 
 class Script(object):
     def generate_experiment(self):
-        exp = Experiment('web', expName, expVersion)
+        exp = Experiment(EXP_TYPE, EXP_NAME, EXP_VERSION, EXP_AUTHOR_MAIL)
 
-        # --- FIRST PAGE --- #
+        # define first page
         p1 = CompositeQuestion(title=u"Hello World", uid="p1")
-        p1_text = TextElement("This is a minimal example.", alignment="center")
-        p1_consent = SingleChoiceElement(u"Do you agree?",
-                                         itemLabels=["Yes", "No"], name="consent")
+        
+        p1_text = TextElement("This is a minimal example.", alignment="center") 
+        p1_consent = SingleChoiceElement("Do you agree?", item_labels=["Yes", "No"], name="consent")
+        p1.append(p1_text, p1_consent)
 
-        p1.addElements(p1_text, p1_consent)
+        # initialize last page
+        # the page will be filled automatically by the on_showing_widget method.
+        p_fin = FinalQuestion(title="Title of last page.")
 
-        # --- LAST PAGE --- #
-        p_fin = FinalQuestion(title=u"Title of last page.")
-
-
-        # --- EXPERIMENT CONTROLS --- #
-        # ------------------------------------------------------------------- #
-        exp.questionController.appendItems(p1)
-
-        exp.questionController.appendItemToFinishQuestionGroup(p_fin)
+        # add pages to experiment
+        exp.page_controller.append(p1)
+        exp.page_controller.append_item_to_finish_section(p_fin)
 
         return exp
 
