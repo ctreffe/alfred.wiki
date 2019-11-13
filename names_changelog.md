@@ -1,4 +1,4 @@
-# Overview of Changed Names between Alfred 0.2b5 and Alfred 0.3
+# Overview of Changed Names between Alfred v0.2b5 and Alfred v0.3b1
 ## Summary
 #### `Question` becomes `Page` 
 - In general, we changed all occurences of `Question` to `Page`, because that is a better reflection of how an alfred experiment is structured.
