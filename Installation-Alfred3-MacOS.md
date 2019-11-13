@@ -1,20 +1,17 @@
-# Installing Alfred 3 on MacOs
+# Installing Alfred on MacOs
 
 If you already have Python 3 installed, you can skip *Prerequisites 1*.
 
 
 ## Prerequisites 1: Python 3 (start from zero)
 
-1. Install **Xcode** from the AppStore. <br>
-(*Note: This is a big download (~6.5 GB) that can take a while even with a fast internet connection.*)
-
-![Xcode-icon](http://www.the-experimenter.com/content/alfred/img/installation/xcode_store.jpg)
-![Xcode-Installation](http://www.the-experimenter.com/content/alfred/img/installation/xcode_license_agreement.jpg)
+1. Install **Xcode** from the AppStore. (*Note: This is a big download (~6.5 GB) that can take a while even with a fast internet connection.*)
 
 2. Open the **terminal** app. You can find it by typing "terminal" into your spotlight search. <br>
 It should look like this:
 
-![terminal](http://www.the-experimenter.com/content/alfred/img/installation/new_terminal.jpg)
+<img src="http://www.the-experimenter.com/content/alfred/img/installation/new_terminal.jpg" width="200">
+
 
 3. Add the commandline tools by executing the following line in terminal:
 
@@ -33,7 +30,9 @@ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/
 brew install python
 ```
 
-## Prerequisites 2: Virtual Environment (if you have an up-to-date Python 3 installed)
+## Prerequisites 2: Virtual Environment
+
+You can start with this step, if you have already installed Python 3.
 
 6. Update the **pip** package, update the **setuptools** and install the package **virtualenv** by executing the following commands in terminal:
 ```bash
@@ -71,8 +70,9 @@ python3 setup.py install
 # Testing your Alfred installation
 Now you should test your Alfred installation. 
 
-- Download the test experiment ([link: test_experiment.zip](http://www.e-scientifics.de/content/alfred/test_experiment.zip) **TODO: Update to Alfred 3**) and extract the archive. 
-- Now, *inside your activated Alfred virtual environment*, switch to the path of the extracted folder and execute **run.py** via python by pasting the following commands into terminal:
+10. Download the [hello world experiment ](https://github.com/jobrachem/alfred-hello_world)
+
+11. Now, *inside your activated Alfred virtual environment* in terminal, switch to the path of the experiment folder and execute **run.py** via python by pasting the following commands into terminal:
 
 ```bash
 cd PATH-TO-FOLDER
@@ -80,7 +80,7 @@ python run.py
 ```
 
 The experiment should start in a new window and look like this:
-![Test Experiment](http://www.the-experimenter.com/content/alfred/img/installation/test_experiment.jpg)
+![Alfred hello world experiment](alfred-hello_world.png)
 
 **Congratulations!** You have now successfully installed Alfred on your machine.
 
