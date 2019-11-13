@@ -1,5 +1,7 @@
 # Alfred Element Reference
 
+>**Important note**: This guide has not yet been updated to correspond to Alfred v0.3b1. This is important, because we changed the naming style of function parameters from `lowerCamelCase` to `underscore_case` and renamed some important classes. A list of all name changes can be retrieved here: [[New names in Alfred v0.3b1|names_changelog]]. An up-to-date version of Alfred's basic input elements can be found in the [demo experiment](http://bit.ly/alfred-demo).
+
 This reference contains information on every element directly accessible by end users. Elements can be used as part of a CompositeQuestion. Parent meta classes and element classes which cannot be accessed directly by end users will be documented separately for developers and advanced users.
 
 For each of the presented elements a table lists all possible call arguments with their respective variable types and default value. **If an argument has no default value it is mandatory to set this argument when using the respective element!** Omitting mandatory arguments will always lead to an exception on initialization.

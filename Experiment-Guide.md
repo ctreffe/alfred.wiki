@@ -1,8 +1,12 @@
 ### Step 1: Starting off fresh
 
+>**Important note**: This guide has not yet been updated to correspond to Alfred v0.3b1. This is important, because we changed the naming style of function parameters from `lowerCamelCase` to `underscore_case` and renamed some important classes. A list of all name changes can be retrieved here: [[New names in Alfred v0.3b1|names_changelog]]. An up-to-date version of Alfred's basic input elements can be found in the [demo experiment](http://bit.ly/alfred-demo).
+
+>**Important note**: This guide refers to Alfred v0.2b5. While most of it is still valid for Alfred v0.3b1, it does need some updates. In the meantime, if you encounter any problems, don't hesitate to contant us via <alfred@psych.uni-goettingen.de>.
+
 To create a new alfred experiment we use the script.py file, which contains the experiment code in every alfred
 experiment. You can download the script.py with a simple experiment template from
-[here](https://github.com/ctreffe/alfred-public/wiki/script.py). To run this experiment locally, you will need a
+[here](https://github.com/jobrachem/alfred-template). To run this experiment locally, you will need a
 working alfred installation (click [here](installation-guide) for the alfred installation guide) and two additional files
 which can be obtained [here for the config.conf](https://github.com/ctreffe/alfred-public/wiki/config.conf) and
 [here for the run.py](https://github.com/ctreffe/alfred-public/wiki/run.py). In this tutorial it is assumed that you
