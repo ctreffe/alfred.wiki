@@ -1,5 +1,5 @@
 [[Home|home]] <br>
-[[FAQs for Alfred 3|FAQs3]] <br>
-[[Experiment Template|template]] <br>
+[[FAQs|FAQs]] <br>
+[Experiment Template](https://github.com/jobrachem/alfred-template)<br>
 [[Element Reference|Element-Reference]] <br>
 [[Experiment Guide|Experiment-Guide]]
