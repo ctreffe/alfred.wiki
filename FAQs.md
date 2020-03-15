@@ -2,7 +2,7 @@
 
 ## What's New in Alfred and Mortimer 3?
 1. [[What's New in Alfred 3?|whats_new_alfred-v1.0]]
-1. [[What's New in Mortimer 3?|whats_new_mortimer3]]
+1. [[What's New in Mortimer 3?|whats_new_mortimer-v0.4]]
 
 ## Setting Up Alfred
 1. [[How do I correctly set the login data for my MongoDB in Alfred?|faq005_db_login_data]]
