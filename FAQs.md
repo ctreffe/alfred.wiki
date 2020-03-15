@@ -1,7 +1,7 @@
 # Frequently Asked Questions
 
 ## What's New in Alfred and Mortimer 3?
-1. [[What's New in Alfred 3?|whats_new_alfred3]]
+1. [[What's New in Alfred 3?|whats_new_alfred-v1.0]]
 1. [[What's New in Mortimer 3?|whats_new_mortimer3]]
 
 ## Setting Up Alfred
