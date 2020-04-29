@@ -99,7 +99,7 @@ The resulting file `mongodb_public.crt` is our public client certificate.
 
 #### Create private-public keypair
 
-We combine the private and public key for clients in one file (this is the file that you enter in your MongoDB config, for example):
+We combine the private and public key in one file (this is the file that you enter in your MongoDB config, for example):
 
 ```bash
 cat mongodb_private.key mongodb_public.crt > mongodb_client_keypair.pem
