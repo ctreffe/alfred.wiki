@@ -4,9 +4,6 @@
 1. [[What's New in Alfred 3?|whats_new_alfred3]]
 1. [[What's New in Mortimer 3?|whats_new_mortimer3]]
 
-## Setting Up Alfred
-1. [[How do I correctly set the login data for my MongoDB in Alfred?|faq005_db_login_data]]
-1. [[How can I use SSL-encryption for transferring experimental data to my MongoDB?|faq006_enabling_ssl]]
 
 ## Programming Questions
 1. [[How can I customize the final page of my Alfred experiment?|faq001_finalpage-custom]]
